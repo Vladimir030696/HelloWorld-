@@ -1,71 +1,48 @@
-let password =  Number(prompt('пароль?'));
-let message;
-if(password === 14) {
-    message = 'Пароль введен верно';
-} else {
-    message = 'Пароль введен неправильно';
-}
-alert(message);
-let c = Number(prompt(`Введите число`));
-(c >= 0 && c <= 10 ) ?  console.log(`Верно`) : console.log(` Не верно`);
-let d = 150;
-let e = 75;
-( d >= 100 || e >= 100) ? console.log(`Верно`) : console.log(`не верно`);
-let a = '2';
-let b = '3';
-alert(Number(a)+ Number(b));
-let  monthNumber = Number(prompt(`Введите месяц`));
-  switch (monthNumber) {
-    case 1:
-        console.log(`зима`)
-  break;
-    case 2:
-        console.log(`зима`)
-  break;
-    case 3:
-        console.log(`весна`)
-  break;
-    case 4:
-        console.log(`весна`)
-  break;
-    case 5:
-        console.log(`весна`)
-  break;
-    case 6:
-        console.log(`лето`)
-  break;
-    case 7:
-        console.log(`лето`)
-  break;
-    case 8:
-        console.log(`лето`)
-  break;
-    case 9:
-        console.log(`осень`)
-  break;
-    case 10:
-        console.log(`осень`)
-  break;
-    case 11:
-        console.log(`осень`)
-  break;
-    case 12:
-        console.log(`зима`)
-  break;
-  default:
-      
-        console.log(`что-то не так`)
-  break;
-  
-  
+  let i = 1;
+  let n = Number(prompt(`Сколько раз вам скать привет ?`))
+  while (i <= n) {
+    alert(`Привет`);
+    i++;
   }
- 
+  let g = 1;
+  while (g < 6) {
+    console.log(g);
+    g++
+  }
+   let v = 7;
+  while (v < 23) {
+    console.log(v);
+    v++
+  }
+const zp = {
+Коля: '200$',
+Вася : '300$',
+Петя : '400$'
+}
+
+for (let key in zp) {
+   console.log(`${key}: ${zp[key]}`);
+};
+let k = 1;
+let s = 1000;
+do {
+  console.log( s / 2 / 2 / 2 / 2 / 2);
+} while (s <= 50);
 
 
+for (let index = 5; index < 31; index += 7) {
+  console.log(index)
+  
+}
 
 
-
-
-
-
+let Friday =
+ [`Сегодня пятница, 5-е число. Необходимо подготовить отчет.`, 
+  `Сегодня пятница, 12-е число. Необходимо подготовить отчет.`,
+   `Сегодня пятница, 19-е число. Необходимо подготовить отчет.`,
+  `Сегодня пятница, 26-е число. Необходимо подготовить отчет.`
+  ];
+for (let i = 0; i < Friday.length; i++) {
+  console.log(Friday[i]);
+}
 
