@@ -1,7 +1,7 @@
   let i = 1;
   let n = Number(prompt(`Сколько раз вам скать привет ?`))
   while (i <= n) {
-    alert(`Привет`);
+    console.log(`Привет`);
     i++;
   }
   let g = 1;
@@ -23,26 +23,20 @@ const zp = {
 for (let key in zp) {
    console.log(`${key}: ${zp[key]}`);
 };
-let k = 1;
+
 let s = 1000;
+const too = 2;
 do {
-  console.log( s / 2 / 2 / 2 / 2 / 2);
-} while (s <= 50);
+  s = s / too;
+  console.log( s );
+} while (s >= 50);
 
 
-for (let index = 5; index < 31; index += 7) {
-  console.log(index)
+
+for (let index = (5); index < 31; index += 7) {
+  console.log(`Сегодня пятница,${index}-е число. Необходимо подготовить отчет.`)
   
 }
 
 
-let Friday =
- [`Сегодня пятница, 5-е число. Необходимо подготовить отчет.`, 
-  `Сегодня пятница, 12-е число. Необходимо подготовить отчет.`,
-   `Сегодня пятница, 19-е число. Необходимо подготовить отчет.`,
-  `Сегодня пятница, 26-е число. Необходимо подготовить отчет.`
-  ];
-for (let i = 0; i < Friday.length; i++) {
-  console.log(Friday[i]);
-}
 
