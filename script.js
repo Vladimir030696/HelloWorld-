@@ -30,19 +30,27 @@ alert(`Пиши Цыфры !!!!!`)
 }
 
 function numbres( e, v){
-  return  v;
+ if (e <= v) {
+console.log(e)  
+ } else {
+  console.log(v)
 }
-console.log(numbres(8,4))
+return ;
+}
+numbres(3,4);
+
+
 function isEven(number) {
-	return number % 2 === 0;
+	return number % 2 === 0 ? `Четоное` : `Нечетное`;
 }
 console.log(isEven(4)); 
 console.log(isEven(5)); 
-function calc(q,w){
-  let sum = q ** w
-  console.log(sum)
-}
 
+function calc(q,w){
+  return sum = q ** w
+  
+}
+ console.log(calc(4,4));
 
 let age =  Number(prompt('сколько вам лет?'));
 let message;
@@ -58,9 +66,9 @@ else {
 }
 alert(message);
 function summa(a, b) {
-  retern = a + b;
+  retern = (a + b);
 }
-let mount = summa(233220,23233245)
+let mount = isNaN(summa(233220,23233245));// Поправил только не понятно правельно или нет ))))
 console.log ( `Сумма сложения ${retern}`);
 
 
@@ -68,54 +76,30 @@ let c = Number(prompt(`Ввидите число задие 6`))
  if (isNaN(c)) {
   alert(`пиши цифры`)
  }
- else if( c <= 10){
-  alert( `${c ** 2}`  )
+ else{
+  alert( `${c ** 3}`  )
  };
 
-
-
-
-
-
-
-
- const circle1 = {
-  radius: 5, // Пример радиуса для circle1
-  getArea: function() {
-    return Math.PI * this.radius * this.radius; // Формула площади круга: π * r²
-  }
-};
-
-const circle2 = {
-  radius: 10, // Пример радиуса для circle2
-  getArea: function() {
+// 7-е задание оченьтяжело дается изза самой 
+// задачи которую нужно следать условия вообще 
+// не понял тут уже геометрия пошла а я ее в школе не любил )))))
+function Circle(radius) {
+  this.radius = radius;
+  // умножаю число пи на this который возвожу в квадрат 
+  this.getArea = function() {
     return Math.PI * this.radius * this.radius;
-  }
-};
-
-// Пример использования:
-console.log("Площадь circle1:", circle1.getArea());
-console.log("Площадь circle2:", circle2.getArea());
-
-
-
-
-
-
-
-const circle13 = {
-  radius: 5,
-  getPerimeter: function() {
+  };
+  // Формула через радиус 2 умножаем на число пи 
+ // и умножаем на радиус 
+  this.getPerimeter = function() {
     return 2 * Math.PI * this.radius;
-  }
-};
-
-const circle23 = {
-  radius: 10,
-  getPerimeter: function() {
-    return 2 * Math.PI * this.radius;
-  }
-};
-
-console.log(`Периметр первого круга: ${circle13.getPerimeter()}`); // Вывод: Периметр первого круга: 31.41592653589793
-console.log(`Периметр второго круга: ${circle23.getPerimeter()}`);
+  };
+}
+// Создание объектов circle1 и circle2
+const circle1 = new Circle(5); 
+const circle2 = new Circle(10); 
+console.log(`Площадь круга 1: ${circle1.getArea()}`); 
+console.log(`Периметр круга 1: ${circle1.getPerimeter()}`); 
+console.log(`Площадь круга 2: ${circle2.getArea()}`);
+console.log(`Периметр круга 2: ${circle2.getPerimeter()}`); 
+ 
