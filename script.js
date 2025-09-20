@@ -73,17 +73,16 @@ alert(message);
 // а если какой-то из входных параметров не число - строку 
 // "Одно или оба значения не являются числами)
 // Создаем функцию, у которой будет два входных параметра ok
-function calcc(a, b) 
-{
-  console.log  (`Одно или оба значения не являются числом ${Number.isNaN(a,b)}`);
-   if (Number.isNaN(a) || Number.isNaN(b)){
-    return;
-   } else {
-    return a + b; 
-   }
-}
-console.log(calcc(3,4))
-
+function calcc(a, b)
+{if (Number(isNaN(a)) || Number(isNaN(b))){
+     console.log  (`Одно или оба значения не являются числом ${a,b}`);
+    return }
+     else { 
+      return a * b; 
+    }
+  }
+    console.log(calcc(3,4))
+   console.log(calcc(`a,b`))
 
 
 
