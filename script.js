@@ -19,24 +19,27 @@ const randomNum = Math.floor(Math.random() * (max - min + 1)) + min;
 function simpleArithmetic() {
   const operations = ["-", "+", "*", "/"];
   let a, b, result;
-  a = Math.floor(Math.random() * 100) + 1;
-  b = Math.floor(Math.random() * 100) + 1;
-  const operatorIndex = Math.floor(Math.random() * operations.length);
-  const operatorItem = operations[operatorIndex];
-  switch (operatorItem) {
-    case "+":
-      result = a + b;
-      break;
-    case "-":
-      result = a - b;
-      break;
-    case "*":
-      result = a * b;
-      break;
-    case "/":
-      result = a / b; 
-      break;
-  }
+  let operatorItem;
+  do {
+    a = Math.floor(Math.random() * 10) + 1;
+    b = Math.floor(Math.random() * 10) + 1;
+    const operatorIndex = Math.floor(Math.random() * operations.length);
+    operatorItem = operations[operatorIndex];
+
+    if (operatorItem === "/") {
+      if (a % b === 0) {
+        result = a / b;
+      } else {
+        continue;
+      }
+    } else {
+      switch (operatorItem) {
+        case "+": result = a + b; break;
+        case "-": result = a - b; break;
+        case "*": result = a * b; break;
+      }
+    }
+  } while (operatorItem === "/" && a % b !== 0);
   const userAnswer = Number(prompt(`Решите пример ${a} ${operatorItem} ${b} =`));
   if (userAnswer === result) {
     alert(`Верно!`);
@@ -44,6 +47,9 @@ function simpleArithmetic() {
     alert(`Неверно, ответ: ${result}`);
   }
 }
+
+
+
 // 1-e zadanie
 const one =[1, 5, 4, 10, 0, 3]
   for (const onee of one ){
@@ -77,13 +83,16 @@ console.log(freee)
 
 
 // 4 - zadanie 
-//С помощью вложенных циклов создайте многомерный массив вида: 
-let arr = [
- [1, 1, 1],
- [1, 1, 1],
- [1, 1, 1]
-];
-console.log(arr[0],arr[1],arr[2]);
+const result = []; 
+for (let i = 0; i < 3; i++) { 
+  const row = []; 
+  for (let j = 0; j < 3; j++) { 
+    row.push(1); 
+  }
+  result.push(row); 
+}
+console.log(result);
+
 
 
 // zadanie 5 
@@ -110,8 +119,7 @@ console.log( filtered );
 //Дан массив: 
  let seven = [9, 8, 7, 6, 5]
  let s =Number((prompt(`угодай число ))`)))
- let b = s
- if( seven.includes(b))
+ if( seven.includes(s))
   { alert(`good`);
   }  
   else{
@@ -202,6 +210,7 @@ for (let i = 0; i < 10; i++) {
   n.push(m);
 }
 const d = n.filter(number => (number % 2 === 0));
+console.log(n);
 console.log(d); 
 
 // zadanie 15 
