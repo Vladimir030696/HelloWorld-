@@ -49,179 +49,149 @@ function simpleArithmetic() {
 }
 
 
-
-// 1-e zadanie
-const one =[1, 5, 4, 10, 0, 3]
-  for (const onee of one ){
-    console.log ( onee)  
-if ( onee === 10 ){
-  break;
-}
+function turnText () {
+  let a = (prompt( `пиши слово`));
+  alert(a.split(``).reverse(``).join(``));
 }
 
 
-// 2-e zadanie 
-//Дан массив: 
-const too =[1, 5, 4, 10, 0, 3]
-let index = too.indexOf(4)
-console.log(index)
-//Найдите индекс значения 
-// в консоле  значение 2 так как 
-// 1 это 0, 5 это 1; и 2 этот 4
+function simpleQuiz() {
+  
+
+  const quiz = [
+           {
+               question: "Какой цвет небо?",
+               options: ["1. Красный", "2. Синий", "3. Зеленый"],
+               correctAnswer: 2 
+           },
+           {
+               question: "Сколько дней в неделе?",
+               options: ["1. Шесть", "2. Семь", "3. Восемь"],
+               correctAnswer: 2
+           },
+           {
+               question: "Сколько у человека пальцев на одной руке?",
+               options: ["1. Четыре", "2. Пять", "3. Шесть"],
+               correctAnswer: 2
+           }
+       ];
+      let num = 0;
+      for (let index = 0; index < quiz.length; index++) {
+       let quizOne = Number(prompt(`Выбере правельный ответ ${quiz[index].question} ${quiz[index].options.join(``)}`)) 
+        if( quizOne === quiz[index].correctAnswer){
+          num++
+          alert(`Молодец правекльно!!`)
+        } else{
+          alert(`Нет правельный ответ `)
+        }
+      }
+      alert(`Вы ответили правельно на ${num} вопроса`)
+    }
 
 
 
-// 3 - zadanie 
-//Дан массив чисел: 
-const free =[1, 3, 5, 10, 20]
-const freee = free.join(" ")
-console.log(freee)
-//С помощью метода 
-//join
-// выведите элементы массива через пробел (пустую строку)
+
+    // 1 zadanie
+    let js = `js`
+    let jsMAX = js.toUpperCase()
+    console.log(jsMAX)
+
+    // 2 zadanie
+    const products = ['Хлеб Бородинский', 'Молоко Молочник', 'Коровка Молоко', 
+'Груша Конференция'];
+const search = 'груша';
+products.forEach((product) => {
+   if (product.toLowerCase().startsWith(search.toLowerCase())) {
+      console.log(product);
+   }
+});
+
+// 3 zadanie 
+//Округлить число 32.58884: До меньшего целого.До большего целого.До ближайшего целого.
+//Используйте встроенные функции Math.floor(), Math.ceil()и Math.round()для округления значений.
+let numbres = 32.58884;
+console.log(Math.floor(numbres))
+console.log(Math.ceil(numbres))
+console.log(Math.round(numbres))
 
 
+// 4 zadanie 
+//Найти минимальное и максимальное значения из чисел 52, 53, 49, 77, 21, 32 и вывести их в консоль.
+//Используйте функции Math.min() и Math.max()
+// для нахождения минимального и максимального значений.
+let nomera =  [52, 53, 49, 77, 21, 32]
+const min = Math.min(...nomera);
+const max = Math.max(...nomera);
 
-// 4 - zadanie 
-const result = []; 
-for (let i = 0; i < 3; i++) { 
-  const row = []; 
-  for (let j = 0; j < 3; j++) { 
-    row.push(1); 
-  }
-  result.push(row); 
+console.log(min)
+console.log(max)
+
+// 5 zadanuie 
+// Создать функцию, которая выводит в консоль случайное число от 1 до 10.
+function random() {
+let m =  Math.floor(Math.random() * 10) + 1;
+console.log(m);
 }
-console.log(result);
-
-
-
-// zadanie 5 
-//Дан массив: 
-let faif = [1, 1, 1]
-//. Добавьте в конец массива значения 2, 2, 2.
-faif.push(2,2,2)
-console.log(faif)
-
+random()
 
 
 // zadanie 6 
-//Дан массив: 
-let sixs = [9, 8, 7, 'a', 6, 5]
-//С помощью метода sort отсортируйте массив и удалите букву 
-//'a'  из массива. Затем выведите массив.
-const filtered = sixs.filter(sixs => sixs !== `a`);
-filtered .sort((a, b) => a - b);
-console.log( filtered );
+//Написать функцию, которая принимает целое число и возвращает массив
+//  случайных чисел от 0 до этого числа. Длина массива должна быть в 
+// два раза меньше переданного числа.
+//В JavaScript функция Math.random() возвращает случайное число от 
+//0 (включительно) до 1 (не включая).
 
-
-
-// zadanie 7
-//Дан массив: 
- let seven = [9, 8, 7, 6, 5]
- let s =Number((prompt(`угодай число ))`)))
- if( seven.includes(s))
-  { alert(`good`);
-  }  
-  else{
-    alert(`no`)}
-//Попросите пользователя угадать число с помощью метода 
-//prompt Если значение, которое ввел пользователь, есть в массиве, выведите в 
-//alert «Угадал», в противном случае — «Не угадал».
-//Используйте метод includes() для проверки наличия элемента.
-// Заданный массив
- 
-
-// zadanie 8
- //Дана строка: 'abcdef'. Выведите в консоль 'fedcba'.
-//Для этого задания вам пригодится метод reverse(). Он располагает элементы массива в порядке, обратном исходному.
-//Преобразуйте строку в массив, используйте 
-//reverse() и снова преобразуйте в строку.
-let abcdef = "abcdef";
-let reverseAbcdef = abcdef.split('').reverse('').join('');
-console.log (reverseAbcdef);
-
-
-// zadanie 9
-// Дан массив: [[1, 2, 3],[4, 5, 6]]
-// Выведите в консоль массив вида:[1, 2, 3, 4, 5, 6]
-// Используйте оператор spread для объединения массивов.
-let nine = [
-  [1, 2, 3],
-  [4, 5, 6]];
-let newNine = [...nine [0],...nine[1]];
-console.log(newNine)
-
-// zadanie 10
-//Создайте массив с произвольными числами (диапазон от 1 до 10).
-//Переберите его с помощью цикла for.В каждой итерации выведите в консоль сумму текущего и следующего элементов массива.
-//Следующий элемент массива можно получить с помощью индекса: i + 1. Обратите внимание, что у последнего элемента нет следующего.
-let ten = [1,2,3,4,5];
-for( let i = 0; i < ten.length -1; i++){
-let tenTwo = ten [i];
-let tenThree = ten[i + 1];
-let summa = tenTwo + tenThree;
-console.log (tenTwo, tenThree, summa)
+function six(n) {
+  const result = [];
+  const two = Math.floor(n / 2);
+  for (let i = 0; i < two; i++) {
+    const b = Math.floor(Math.random() * (n + 1));
+    result.push(b);
+  }
+  return result;
 }
+const q = 10;
+const p = six(q);
+console.log(p);
 
 
 
-// zadanie 11 
-//Создайте функцию, которая принимает на вход массив целых чисел,
-//а возвращает массив квадратов этих чисел.
-// Используйте метод map() для создания нового массива на основе исходного массива.
-const salari = [100,200,300];
-let resylt = salari.map(item => ( item  ** 2 ));
-console.log( resylt);
-
-
-
-// zadanie 12 
-// Создайте функцию, которая принимает на вход массив строк, а возвращает массив длины слов.
-// Используйте метод map() для создания нового массива, где каждый элемент является длиной строки из исходного массива.
- function twelve(words) {
-  return words.map(word => word.length);
+// zadanie 7 
+//Создать функцию, которая принимает два целых числа и возвращает случайное число в этом диапазоне.
+//Функция принимает два целых числа и возвращает случайное число в этом диапазоне с использованием 
+//Math.random(), Math.floor() или Math.ceil().
+function getRandomInt(min, max) {
+  min = Math.ceil(min); 
+  max = Math.floor(max); 
+  return Math.floor(Math.random() * (max - min + 1)) + min;
 }
-const hay = ["привет"];
-const lengths = twelve(hay);
-console.log(lengths);
+let randomNumber = getRandomInt(5, 15);
+console.log(randomNumber);
+
+
+// zadanie 8 
+//Вывести в консоль текущую дату
+
+const currentDate = new Date();
+console.log(currentDate);
 
 
 
-// zadanie 13
-//Создайте функцию, которая принимает на вход массив целых чисел,
-//а возвращает массив, содержащий только отрицательные значения.
-//Используйте метод filter() для создания нового массива на основе условия проверки отрицательности числа.
-const ages = [11, -18, 10, -17, 21, -31, 16];
-const filteredAges = ages.filter(age => (age < 0));
-console.log(filteredAges)
+
+let theBigDay = new Date(2025, 9, 30);
+theBigDay.setDate(73); 
+console.log(theBigDay)
 
 
-//zadanie 14 
-//Создайте массив, состоящий из 10 значений. Значения массива необходимо сгенерировать с помощью метода 
-//Math.random() в диапазоне от 0 до 10.
-//В данном массиве найдите все четные значения и добавьте их в новый массив.
-//  Результат работы программы необходимо вывести в консоль — это будут два массива: 
-// исходный массив и массив с четными значениями.
-//Используйте цикл для генерации исходного массива и метод 
-//filter() для создания массива с четными числами.
-const n = [];
-for (let i = 0; i < 10; i++) {
-  const m =  Math.floor(Math.random() * 10); 
-  n.push(m);
-}
-const d = n.filter(number => (number % 2 === 0));
-console.log(n);
-console.log(d); 
 
-// zadanie 15 
-//Создайте массив, состоящий из 6 элементов. Элементы массива необходимо сгенерировать с помощью 
-//Math.random() в диапазоне от 1 до 10.
-//Требуется найти среднее арифметическое этих цифр, результат программы вывести в консоль.
-// Для вычисления среднего арифметического воспользуйтесь методом 
-// reduce() для суммирования всех элементов массива и разделите результат на их количество.
-const array = Array.from({ length: 6 }, () => Math.floor(Math.random() * 10) + 1);
-const sum = array.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
-const average = sum / array.length;
-console.log("Массив:", array);
-console.log("Сумма элементов:", sum);
-console.log("Среднее арифметическое:", average);
+
+
+
+let currenntDate = new Date();
+const currentDatee = new Date();
+const optionss = { weekday: 'long', year: 'numeric', month: 'long', 
+day: 'numeric' };
+let options = {hour: '2-digit', minute:'2-digit', second:'2-digit'};
+const formattedDate = currentDatee.toLocaleDateString('ru-RU', optionss);
+console.log(formattedDate,currenntDate.toLocaleTimeString('ru-RU', options,))
