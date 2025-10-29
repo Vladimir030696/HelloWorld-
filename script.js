@@ -96,14 +96,20 @@ function simpleQuiz() {
 function stoneScissors() {
   // 1. Получение выбора пользователя
   const user = prompt("Выберите: камень, ножницы или бумага?").toLowerCase();
+  if (!["камень", "ножницы", "бумага"].includes(user)) {  
+        alert(` Ты ввел белеберду! Пожалуйста, выберите камень, ножницы или бумагу. другое выбирать не надо *))))`);  
+        return;  
+    } 
   // 2. Генерация случайного выбора компьютера
   const choices = ["камень", "ножницы", "бумага"];
   const computer = choices[Math.floor(Math.random() * choices.length)];
   // 3. Определение победителя
   let result = "";
+
   if (user === computer) {
     result = "Ничья!";
-  } else if (
+  } 
+  else if (
     (user === "камень" && computer === "ножницы") ||
     (user === "ножницы" && computer === "бумага") ||
     (user === "бумага" && computer === "камень")

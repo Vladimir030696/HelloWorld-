@@ -66,6 +66,12 @@ html {
   margin-top: 530px;
 }
 
+.conteiner__star40 {
+  position: absolute;
+  padding-left: 800px;
+  margin-top: -220px;
+}
+
 .conteiner {
   padding-top: 21px;
 }
@@ -91,7 +97,7 @@ html {
 .top__title {
   padding-top: 196px;
   margin-bottom: 16px;
-  color: rgb(26, 23, 23);
+  color: #202027;
   font-family: "Montserrat";
   font-size: 64px;
   font-weight: 700;
@@ -148,7 +154,7 @@ html {
   }
 }
 .paragraph {
-  color: rgb(32, 32, 39);
+  color: #202027;
   font-family: "Montserrat";
   font-size: 24px;
   font-weight: 500;
@@ -156,6 +162,10 @@ html {
   letter-spacing: 0px;
   text-align: left;
   width: 720px;
+}
+
+.forparagraphmob {
+  display: none;
 }
 
 .button {
@@ -169,10 +179,10 @@ html {
   font-size: 24px;
   font-family: sans-serif;
   transition: background-color 1s;
-  background-color: black;
   margin-top: 48px;
   font-family: "Montserrat";
   font-weight: 500;
+  background-color: #202027;
 }
 
 .button:hover {
@@ -216,9 +226,8 @@ html {
 }
 
 .for-box {
-  background-color: black;
+  background-color: #202027;
   background-repeat: no-repeat;
-  background-image: url(img/for__star.png);
   background-position: 883px 53px;
   height: 1424px;
 }
@@ -251,6 +260,7 @@ html {
   flex-wrap: wrap;
   gap: 32px;
   margin-top: 72px;
+  position: relative;
 }
 
 .for2 {
@@ -457,7 +467,7 @@ html {
 }
 
 .section {
-  background-color: black;
+  background-color: #202027;
   height: auto;
   padding-bottom: 144px;
 }
@@ -868,6 +878,7 @@ html {
     width: 250px;
     height: 49px;
     padding-top: 48px;
+    display: block;
   }
   .for__conteinerbig {
     min-width: 290px;
