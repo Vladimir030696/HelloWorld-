@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+<style>
+.hidden {
+    display: none;
+}
+.clr{
+    color: blue;
+}
+.btn{
+    margin-left: 300px;
+    font-size: 40px;
+
+}
+.tl{
+    margin-left: 300px;
+    font-size: 70px;
+}
+.p{
+    margin-left: 300px;
+    font-size: 70px;
+}
+.tex{
+    margin-left: 300px;
+    font-size: 70px;
+}
+.chang{
+    margin-left: 300px;
+    font-size: 40px;
+
+}
+.color{
+    margin-left: 300px;
+    font-size: 40px;
+
+}
+.description{
+    margin-left: 300px;
+    font-size: 40px;
+}
+.descrip{
+     margin-left: 300px;
+    font-size: 40px;
+}
+</style>
+</head>
+<body>
+
+
+    <h1 class="tl">Hello word</h1>
+<button class="btn">добавь текст - удали текст</button>
+
+<p class="p">Lorem, ipsum.</p>
+<button class="color">Поменяй цвет</button>
+
+<h1 class="tex">Hello word</h1>
+<button class="chang">Измени текст</button>
+
+
+<p class="description">Lorem, ipsum dolor.</p>
+<p class="description">Lorem, ipsum dolor.</p>
+<p class="description">Lorem, ipsum dolor.</p>
+
+
+<p class="descrip">Lorem, ipsum.</p>
+<p class="descrip">Lorem, ipsum.</p>
+<p class="descrip">Lorem, ipsum.</p>
+
+
+<button class="add">Добавь текст</button>
+<p class="text_info">Lorem ipsum dolor sit.</p>
+<div class="cont"></div>
+<button class="remuv">Удали параграф</button>
+
+<script class="script">
+    const tlEl = document.querySelector('.tl');
+    const btnEl = document.querySelector('.btn');
+    const pEl = document.querySelector('.p')
+    const colorEl = document.querySelector('.color')
+    const texEl = document.querySelector('.tex')
+    const changEl = document.querySelector('.chang')
+    const descriptionEl = document.querySelectorAll('.description')
+    const descripEl =  document.querySelectorAll('.descrip')
+    const addEl = document.querySelector('.add')
+    const contEl = document.querySelector('.cont')
+    const remuvEl = document.querySelector('.remuv')
+   
+
+
+remuvEl.addEventListener('click', function () {
+     const text_infoEl = document.querySelector('.text_info')
+     text_infoEl.remove();
+    });
+
+
+addEl.addEventListener('click', function () {
+    const haedEl = document.createElement('h2')
+    haedEl.textContent = 'lorem lorem';
+    contEl.appendChild(haedEl)
+    });
+
+    setTimeout(() => {
+  descripEl.forEach(element => {
+  element.textContent = 'Новый текст';
+})} ,400 );
+  
+  setTimeout(() => {
+    descriptionEl.forEach(element => {
+  element.textContent = 'Измененный текст';
+})} ,410 );
+ 
+ 
+    changEl.addEventListener('click', function () {
+     texEl.textContent = 'Привет мир'
+    });
+  
+    colorEl.addEventListener('click', function () {
+     pEl.classList.toggle('clr')
+    });
+    
+    btnEl.addEventListener('click', function () {
+     tlEl.classList.toggle('hidden')
+    });
+    </script>
+</body>
+</html>

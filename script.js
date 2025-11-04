@@ -124,110 +124,12 @@ function stoneScissors() {
   alert(`Результат: ${result}`);
 }
 
+const btnEl = document.querySelector(`.btn`);
 
-// 1 zadanie
-const people = [
-  { name: 'Глеб', age: 29 },
-  { name: 'Анна', age: 17 },
-  { name: 'Олег', age: 7 },
-  { name: 'Оксана', age: 47 }
-];
-people.sort((a,b) => a.age - b.age)
-console.log(people)
-// Допишите колбэк для sort, изучите, как работает колбэк, в документации
-//Помните, что метод 
-//sort принимает функцию сравнения в качестве аргумента. Эта функция должна принимать два элемента массива и возвращать значение < 0,
-// если первый элемент должен быть перед вторым, и значение > 0, если второй элемент должен быть перед первым.
+const top__titleEl = document.querySelector(`.top__title`)
+const top__titleEL = `Новый текст`
 
-
-
-
-// 2 zadanie 
-//Реализуйте функцию filter которая должна работать аналогично методу массива filter. Возьмите за основу функцию 
-//map, которую мы реализовывали на уроке.Чтобы из функции map сделать filter, нужно, в зависимости от результата вызова 
-//ruleFunction, принимать решение о том, добавлять в результирующий массив очередной элемент или нет.
-
-function isPositive(nambur) {
-// писать код тут
-return nambur > 0
-}
-function isMale(person) {
-// писать код тут
- return person.gender === 'male',`female`;
-}
-function filter(arr, ruleFunction) {
-  const result = []; 
-
-  for (let i = 0; i < arr.length; i++) {
-    const currentItem = arr[i];
-    if (ruleFunction(currentItem)) {
-      result.push(currentItem);
-    }
-  }
-  
-  return result;
-}
-
-
-console.log(filter([3, -4, 1, 9], isPositive));
-
-const peoplee = [
-   {name: 'Глеб', gender: 'male'},
-   {name: 'Анна', gender: 'female'},
-   {name: 'Олег', gender: 'male'},
-   {name: 'Оксана', gender: 'female'}
-];
-
-console.log(filter(peoplee, isMale));
-
-//Функция filter должна принимать массив и функцию-правило (которое возвращает 
-//true или false для каждого элемента),
-// а возвращать — новый массив, который содержит только те элементы, для которых функция-правило возвращает true.
-
-
-// 3 zadanie
-function logCurrentDate() {
-  const now = new Date();
-  console.log(now.toLocaleString());
-}
-const intervalId = setInterval(logCurrentDate, 3000);
-setTimeout(() => {
-  clearInterval(intervalId); 
-  console.log("30 секунд прошло"); 
-}, 30000);
-
-
-// 4 zadanie
-//Сейчас код ниже выводит в консоль «Привет, Глеб!» сразу после запуска.
-//Допишите функцию delayForSecond так, чтобы приветствие выводилось в консоль не сразу, а спустя 1 секунду. Используйте 
-//setTimeout.
-function delayForSecond(callback) {
-    // Код писать можно только внутри этой функции
-   setTimeout(callback,1000);
-}
-
-delayForSecond(function () {
-   console.log('Привет, Глеб!');
+btnEl.addEventListener('click', function (e) {
+top__titleEl.classList.toggle(`top__title`)
 })
 
-
-
-// 5 zadanie 
-// Функция delayForSecond через 1 секунду пишет в консоль 
-// «Прошла одна секунда», а затем вызывает переданный колбэк
-function delayForSecond(cb) {
-    setTimeout(() => {
-        console.log('Прошла одна секунда');
-        if(cb) {  cb(); }
-    }, 1000)
-}
-
-// Функция sayHi выводит в консоль приветствие для указанного имени
-function sayHi (name) {
-    console.log('Привет, ${name}!');
-}
-
-// Код выше менять нельзя
-
-// Нужно изменить код ниже:
-delayForSecond(() => sayHi('Глеб'))
