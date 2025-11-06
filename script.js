@@ -124,12 +124,11 @@ function stoneScissors() {
   alert(`Результат: ${result}`);
 }
 
-const btnEl = document.querySelector(`.btn`);
-
-const top__titleEl = document.querySelector(`.top__title`)
-const top__titleEL = `Новый текст`
-
-btnEl.addEventListener('click', function (e) {
-top__titleEl.classList.toggle(`top__title`)
-})
-
+    function randomColor() {
+        const randomColorNumber = Math.floor(Math.random() * 16777215);
+        const hexColor = "#" + randomColorNumber.toString(16).padStart(6, '0');
+        const colorElement = document.querySelector('.section');
+        if (colorElement) {
+            colorElement.style.backgroundColor = hexColor;
+        }
+    }
