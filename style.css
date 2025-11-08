@@ -70,6 +70,7 @@ html {
   position: absolute;
   padding-left: 800px;
   margin-top: -220px;
+  display: block;
 }
 
 .conteiner {
@@ -720,6 +721,9 @@ html {
     margin-top: -260px;
   }
   .heeaderstar4 {
+    display: none;
+  }
+  .conteiner__star40 {
     display: none;
   }
   .paragraph {
