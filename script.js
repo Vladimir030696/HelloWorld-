@@ -55,8 +55,13 @@ function simpleArithmetic() {
 
 
 function turnText() {
+
   let a = (prompt(`пиши слово`));
+ if (a !== null){
   alert(a.split(``).reverse(``).join(``));
+ } else {
+    alert("Вы отменили ввод.");
+  }
 }
 
 
@@ -82,10 +87,10 @@ function simpleQuiz() {
   ];
   let num = 0;
   for (let index = 0; index < quiz.length; index++) {
-    let quizOne = Number(prompt(`Выбере правельный ответ ${quiz[index].question} ${quiz[index].options.join(``)}`))
+    let quizOne = Number(prompt(`Выберите правельный ответ ${quiz[index].question} ${quiz[index].options.join(``)}`))
     if (quizOne === quiz[index].correctAnswer) {
       num++
-      alert(`Молодец правекльно!!`)
+      alert(`Молодец правельно!!`)
     } else {
       alert(`Нет правельный ответ `)
     }
@@ -94,22 +99,17 @@ function simpleQuiz() {
 }
 
 function stoneScissors() {
-  // 1. Получение выбора пользователя
-  const user = prompt("Выберите: камень, ножницы или бумага?").toLowerCase();
+  const user = prompt("Выберите: камень, ножницы или бумага?");
   if (!["камень", "ножницы", "бумага"].includes(user)) {  
         alert(` Ты ввел белеберду! Пожалуйста, выберите камень, ножницы или бумагу. другое выбирать не надо *))))`);  
         return;  
     } 
-  // 2. Генерация случайного выбора компьютера
   const choices = ["камень", "ножницы", "бумага"];
   const computer = choices[Math.floor(Math.random() * choices.length)];
-  // 3. Определение победителя
   let result = "";
-
   if (user === computer) {
     result = "Ничья!";
-  } 
-  else if (
+  } else if (
     (user === "камень" && computer === "ножницы") ||
     (user === "ножницы" && computer === "бумага") ||
     (user === "бумага" && computer === "камень")
@@ -118,7 +118,6 @@ function stoneScissors() {
   } else {
     result = "Компьютер победил!";
   }
-  // 4. Вывод результата
   alert(`Вы выбрали: ${user}`);
   alert(`Компьютер выбрал: ${computer}`);
   alert(`Результат: ${result}`);
@@ -132,3 +131,4 @@ function stoneScissors() {
             colorElement.style.backgroundColor = hexColor;
         }
     }
+
